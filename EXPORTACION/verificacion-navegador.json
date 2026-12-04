@@ -1,0 +1,98 @@
+[
+  {
+    "vista": "original",
+    "http": 200,
+    "titulo": "CREA CON IA — Imágenes para Sublimación, DTF y Serigrafía con IA",
+    "imagenes": [
+      {
+        "alt": "Espacio de trabajo con prensa térmica, playera sublimada y diseños impresos",
+        "complete": true,
+        "width": 1472
+      },
+      {
+        "alt": "Diseños para prendas",
+        "complete": true,
+        "width": 1472
+      },
+      {
+        "alt": "Objetos personalizados",
+        "complete": true,
+        "width": 1472
+      },
+      {
+        "alt": "Gráficos para impresión",
+        "complete": true,
+        "width": 1472
+      }
+    ],
+    "botonesCompra": 3,
+    "temario": 4,
+    "precio": "$479.65 MXN",
+    "desbordamiento": false,
+    "errores": []
+  },
+  {
+    "vista": "exportacion",
+    "http": 200,
+    "titulo": "CREA CON IA — Imágenes para Sublimación, DTF y Serigrafía con IA",
+    "imagenes": [
+      {
+        "alt": "Espacio de trabajo con prensa térmica, playera sublimada y diseños impresos",
+        "complete": true,
+        "width": 1472
+      },
+      {
+        "alt": "Diseños para prendas",
+        "complete": true,
+        "width": 1472
+      },
+      {
+        "alt": "Objetos personalizados",
+        "complete": true,
+        "width": 1472
+      },
+      {
+        "alt": "Gráficos para impresión",
+        "complete": true,
+        "width": 1472
+      }
+    ],
+    "botonesCompra": 3,
+    "temario": 4,
+    "precio": "$479.65 MXN",
+    "desbordamiento": false,
+    "errores": []
+  },
+  {
+    "vista": "exportacion-movil",
+    "http": 200,
+    "titulo": "CREA CON IA — Imágenes para Sublimación, DTF y Serigrafía con IA",
+    "imagenes": [
+      {
+        "alt": "Espacio de trabajo con prensa térmica, playera sublimada y diseños impresos",
+        "complete": true,
+        "width": 1472
+      },
+      {
+        "alt": "Diseños para prendas",
+        "complete": true,
+        "width": 1472
+      },
+      {
+        "alt": "Objetos personalizados",
+        "complete": true,
+        "width": 1472
+      },
+      {
+        "alt": "Gráficos para impresión",
+        "complete": true,
+        "width": 1472
+      }
+    ],
+    "botonesCompra": 3,
+    "temario": 4,
+    "precio": "$479.65 MXN",
+    "desbordamiento": false,
+    "errores": []
+  }
+]

@@ -1,0 +1,7 @@
+Instalación: bun install --frozen-lockfile; 521 paquetes, correcta.
+Pruebas: npm run test -- --maxWorkers=2; 2 archivos, 4 pruebas aprobadas.
+Ejecución independiente: npm run dev -- --host 127.0.0.1 --port 8091, con entorno limpio sin credenciales de Lovable.
+Importaciones revisadas: 215 en 65 archivos; faltantes: 0.
+Originales: 83 archivos con SHA-256 idéntico al proyecto.
+Navegador: HTTP 200, 4 imágenes completas, 3 enlaces de compra correctos, 4 temas, $479.65 MXN, sin desbordamientos ni errores JavaScript.
+Compilación de producción: no realizada.
