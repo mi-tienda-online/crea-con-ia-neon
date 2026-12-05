@@ -62,10 +62,10 @@ const cards = [
 ];
 
 const perfiles = [
-  { t: "Sublimación", d: "Personas que personalizan tazas, textiles y objetos y quieren nuevas formas de crear sus diseños." },
-  { t: "DTF", d: "Quienes imprimen transfers y buscan explorar la IA para generar imágenes para sus impresiones." },
-  { t: "Serigrafía", d: "Serigrafistas interesados en incorporar la IA a la preparación de sus gráficos." },
-  { t: "Diseño gráfico", d: "Diseñadores que desean explorar la inteligencia artificial dentro de su proceso creativo." },
+  { t: "Sublimación", d: "Personas interesadas en la creación de imágenes relacionadas con la sublimación." },
+  { t: "DTF", d: "Personas interesadas en imágenes para el ámbito de la impresión DTF." },
+  { t: "Serigrafía", d: "Personas interesadas en la creación de imágenes para serigrafía." },
+  { t: "Diseño gráfico", d: "Personas interesadas en la creación de imágenes con inteligencia artificial." },
 ];
 
 export function NeonLanding() {
@@ -134,20 +134,21 @@ export function NeonLanding() {
             </div>
             <div className="reveal neon-card space-y-4 rounded-2xl p-7 text-base leading-relaxed text-muted-foreground [animation-delay:120ms]">
               <p>
-                ¿Tienes una idea en mente y quieres convertirla en una imagen para tus proyectos? Descubre cómo combinar
-                tu creatividad con la inteligencia artificial para explorar estilos, desarrollar conceptos visuales y
-                crear diseños destinados a sublimación, impresión directa al film (DTF) y serigrafía.
+                En este curso aprenderás a generar imágenes con Inteligencia Artificial
+                y descubrirás nuevas posibilidades para desarrollar tus propias ideas de diseño.
               </p>
               <p>
-                En el curso <strong className="text-foreground">Creación de imágenes para Sublimación, DTF y
-                Serigrafía con Inteligencia Artificial</strong> conocerás cómo llevar tus imágenes al mundo de la
-                impresión y trabajar aspectos del color mediante técnicas como la simulación de color y semitonos,
-                cuatricromía y separación de colores.
+                La IA está transformando la manera de crear. Mantenerte actualizado y
+                conocer estas nuevas herramientas puede ayudarte a estar a la vanguardia
+                y ofrecer nuevas propuestas en tu negocio de sublimación, DTF o serigrafía.
               </p>
               <p>
-                Amplía tus recursos creativos, explora nuevas posibilidades para personalizar prendas y objetos, y
-                aprende a preparar propuestas visuales pensadas para distintos procesos de impresión. La tecnología
-                aporta nuevas herramientas; tu imaginación sigue marcando la dirección.
+                <strong className="text-foreground">No te quedes atrás.</strong> Aprovecha esta nueva era,
+                amplía tu creatividad y descubre cómo incorporar la Inteligencia Artificial
+                a tu mundo de la impresión.
+              </p>
+              <p>
+                ¡Es momento de actualizarte y explorar nuevas posibilidades!
               </p>
             </div>
           </div>
@@ -213,21 +214,13 @@ export function NeonLanding() {
             </div>
             <div className="reveal neon-card space-y-5 rounded-2xl p-7 text-base leading-relaxed text-muted-foreground [animation-delay:120ms]">
               <p>
-                La inteligencia artificial está abriendo nuevas posibilidades en el mundo del diseño. Mantenerte al
-                día te permite explorar herramientas, descubrir otras formas de crear y ampliar tus recursos
-                creativos en un entorno que evoluciona constantemente.
-              </p>
-              <p>
-                Este curso te invita a descubrir cómo integrar herramientas de inteligencia artificial en la creación
-                de imágenes para sublimación, DTF y serigrafía. Aprende, experimenta y encuentra nuevas maneras de
-                desarrollar propuestas visuales con tu propio estilo.
-              </p>
-              <p>
-                No esperes a que la creatividad avance sin ti. Aprovecha este momento para actualizar tus
-                conocimientos, explorar nuevas posibilidades y prepararte para destacar con ideas propias.
+                En los negocios de sublimación, DTF y serigrafía, mantenerse al día
+                con las nuevas herramientas creativas puede marcar una diferencia.
+                La Inteligencia Artificial abre nuevas posibilidades para explorar
+                ideas, desarrollar conceptos propios y presentar propuestas visuales.
               </p>
               <p className="font-display font-bold uppercase tracking-wide text-cyan">
-                Actualízate hoy. Explora lo que puedes crear mañana.
+                Actualiza tu creatividad. Explora lo que la IA puede aportar a tus diseños.
               </p>
             </div>
           </div>
