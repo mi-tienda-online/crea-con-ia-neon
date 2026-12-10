@@ -1,10 +1,13 @@
 
 import type { ReactNode } from "react";
 import heroCurso from "@/assets/hero-curso.webp";
-import disenoPato from "@/assets/diseno-pato-motociclista.webp";
 import tazaCactus from "@/assets/taza-cactus.webp";
 import camisetaBallena from "@/assets/camiseta-ballena.webp";
 import { AFFILIATE_URL, PRICE_CURRENCY, PRICE_LABEL } from "@/lib/offer";
+import tallerDtf from "@/assets/Taller DTF con Banana Punk.png";
+import escorpion from "@/assets/Serigrafía DUOSS_ Escorpión Metálico.png";
+import disenosMusicales from "@/assets/Taller de sublimación neón con diseños musicales.png";
+import octopus from "@/assets/Estudio de impresión octopus DUOSS.png";
 
 function CtaButton({
   children,
@@ -50,7 +53,6 @@ function Logo() {
 function Divider() {
   return <div aria-hidden className="neon-divider mx-auto max-w-6xl" />;
 }
-
 const cards = [
   {
     img: camisetaBallena,
@@ -65,13 +67,30 @@ const cards = [
     alt: "Taza negra personalizada con ilustración de cactus vaquero",
   },
   {
-    img: disenoPato,
-    title: "Ilustraciones que destacan",
-    text: "Desarrolla conceptos visuales originales para dar identidad a tus proyectos.",
-    alt: "Ilustración de un pato motociclista con lettering de estilo vintage",
+    img: tallerDtf,
+    title: "Diseños para DTF",
+    text: "Descubre propuestas visuales para crear productos personalizados.",
+    alt: "Diseño de taller DTF con Banana Punk",
+  },
+  {
+    img: escorpion,
+    title: "Serigrafía con carácter",
+    text: "Explora un diseño metálico de escorpión para impresión.",
+    alt: "Diseño de serigrafía DUOSS con escorpión metálico",
+  },
+  {
+    img: disenosMusicales,
+    title: "Creatividad musical",
+    text: "Inspírate con diseños de temática musical para sublimación.",
+    alt: "Diseños musicales para sublimación con estilo neón",
+  },
+  {
+    img: octopus,
+    title: "Estudio de impresión",
+    text: "Conoce una propuesta gráfica de impresión con temática de pulpo.",
+    alt: "Estudio de impresión Octopus DUOSS",
   },
 ];
-
 const perfiles = [
   {
     t: "Sublimación",
