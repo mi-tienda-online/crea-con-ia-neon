@@ -1,13 +1,13 @@
 
 import type { ReactNode } from "react";
 import heroCurso from "@/assets/hero-curso.webp";
-import tazaCactus from "@/assets/taza-cactus.webp";
-import camisetaBallena from "@/assets/camiseta-ballena.webp";
 import { AFFILIATE_URL, PRICE_CURRENCY, PRICE_LABEL } from "@/lib/offer";
 import tallerDtf from "@/assets/Taller DTF con Banana Punk.png";
 import escorpion from "@/assets/Serigrafía DUOSS_ Escorpión Metálico.png";
 import disenosMusicales from "@/assets/Taller de sublimación neón con diseños musicales.png";
 import octopus from "@/assets/Estudio de impresión octopus DUOSS.png";
+import bloodyShark from "@/assets/Taller DTF con diseño Bloody Shark y DUOSS.png";
+import highjump from "@/assets/Taller de sublimación y camisetas HIGHJUMP.png";
 
 function CtaButton({
   children,
@@ -55,17 +55,17 @@ function Divider() {
 }
 const cards = [
   {
-    img: camisetaBallena,
-    title: "Diseños que se llevan",
-    text: "Explora propuestas gráficas para playeras y prendas personalizadas.",
-    alt: "Playera negra con ilustración de una orca y diseño marino",
-  },
+  img: highjump,
+  title: "HIGHJUMP: energía urbana",
+  text: "Diseños deportivos y urbanos para personalizar prendas.",
+  alt: "Camiseta negra con diseño de personaje practicando skateboard",
+},
   {
-    img: tazaCactus,
-    title: "Objetos con personalidad",
-    text: "Imagina tus ideas convertidas en tazas y artículos para personalizar.",
-    alt: "Taza negra personalizada con ilustración de cactus vaquero",
-  },
+  img: bloodyShark,
+  title: "Bloody Shark: creatividad sin límites",
+  text: "Diseños impactantes para personalizar prendas mediante DTF y sublimación.",
+  alt: "Playera negra con diseño Bloody Shark y DUOSS en un taller de impresión",
+},
   {
     img: tallerDtf,
     title: "Diseños para DTF",
