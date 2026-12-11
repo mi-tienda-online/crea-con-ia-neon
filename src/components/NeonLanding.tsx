@@ -5,7 +5,7 @@ import { AFFILIATE_URL, PRICE_CURRENCY, PRICE_LABEL } from "@/lib/offer";
 import tallerDtf from "@/assets/Taller DTF con Banana Punk.png";
 import escorpion from "@/assets/Serigrafía DUOSS_ Escorpión Metálico.png";
 import disenosMusicales from "@/assets/Taller de sublimación neón con diseños musicales.png";
-import octopus from "@/assets/Estudio de impresión octopus DUOSS.png";
+import octopus from "@/assets/octopus-duoss.webp.png";
 import bloodyShark from "@/assets/Taller DTF con diseño Bloody Shark y DUOSS.png";
 import highjump from "@/assets/Taller de sublimación y camisetas HIGHJUMP.png";
 
