@@ -2,7 +2,7 @@
 import type { ReactNode } from "react";
 import heroCurso from "@/assets/hero-curso.webp";
 import { AFFILIATE_URL, PRICE_CURRENCY, PRICE_LABEL } from "@/lib/offer";
-import tallerDtf from "@/assets/Taller DTF con Diseño Banana Punk.webp";
+import tallerDtf from "@/assets/banana-punk-duoss.png";
 import escorpion from "@/assets/Serigrafía DUOSS_ Escorpión Metálico.png";
 import disenosMusicales from "@/assets/Taller de sublimación neón con diseños musicales.png";
 import octopus from "@/assets/octopus-duoss.webp.png";
